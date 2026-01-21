@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tanmay Malvi | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family:'Inter',sans-serif;
+    scroll-behavior:smooth;
+    cursor: url('https://cdn-icons-png.flaticon.com/512/32/32339.png'), auto;
+    background-color: #0b0f1a;
+  }
+
+  a:hover {
+    text-shadow: 0 0 8px #f97316; /* orange glow */
+    transition: 0.3s;
+  }
+
+  .hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 165, 0, 0.4);
+    transition: 0.3s;
+  }
+</style>
+</head>
+
+<body class="text-white">
+
+<!-- Mobile Menu Button -->
+<button id="menuBtn" class="md:hidden fixed top-4 left-4 z-50 bg-orange-500 p-2 rounded">
+☰
+</button>
+
+<div class="flex">
+
+<!-- SIDEBAR -->
+<aside id="sidebar" class="fixed top-0 left-0 z-40 w-64 h-screen bg-[#050812] p-6 transform -translate-x-full md:translate-x-0 transition duration-300">
+  
+  <!-- Profile -->
+  <div class="text-center">
+    <img src="tanmay photo.jpeg" class="w-28 h-28 rounded-full mx-auto border-4 border-orange-500">
+    <h2 class="mt-4 text-xl font-bold">Tanmay Malvi</h2>
+    <p class="text-orange-500 text-sm">UI/UX Designer</p>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="mt-10 space-y-4 text-center font-medium">
+    <a href="#home" class="block hover:text-orange-500">Home</a>
+    <a href="#about" class="block hover:text-orange-500">About Me</a>
+    <a href="#resume" class="block hover:text-orange-500">Resume</a>
+    <a href="#skills" class="block hover:text-orange-500">Skills</a>
+    <a href="#experience" class="block hover:text-orange-500">Experience</a>
+    <a href="#projects" class="block hover:text-orange-500">Projects</a>
+    <a href="#contact" class="block hover:text-orange-500">Contact</a>
+  </nav>
+
+  <!-- Sidebar Social Icons -->
+  <div class="absolute bottom-6 left-0 w-full flex justify-center gap-6 text-xl">
+    <a href="https://github.com/Tanmaymalvi" target="_blank" class="text-gray-400 hover:text-orange-500 transition">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/tanmay-malvi-553408331" target="_blank" class="text-gray-400 hover:text-orange-500 transition">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://instagram.com/tanmay_malvi_123" target="_blank" class="text-gray-400 hover:text-orange-500 transition">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="flex-1 ml-0 md:ml-64 px-6 md:px-20 space-y-40">
+
+<!-- HOME -->
+<section id="home" class="min-h-screen flex flex-col md:flex-row items-center justify-between">
+  <div>
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+      Hi, I’m <br>
+      <span class="text-orange-500">Tanmay Malvi</span>
+    </h1>
+
+    <h3 class="mt-4 text-2xl">
+      <span class="text-orange-500">Designer</span> / Frontend Developer
+    </h3>
+
+    <p class="mt-5 text-gray-400 max-w-lg">
+      I design and build modern, minimal, and user-focused web interfaces
+      with a strong emphasis on UI/UX and frontend performance.
+    </p>
+  </div>
+
+  <!-- Image + Shape -->
+  <div class="relative mt-12 md:mt-0">
+    <div class="absolute -top-12 -left-12 w-80 h-80 rounded-full bg-gradient-to-r from-orange-500 to-transparent blur-3xl"></div>
+    <img src="tanmay photo.jpeg" class="relative rounded-3xl w-72">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="text-3xl font-bold mb-6">About Me</h2>
+  <p class="text-gray-400 max-w-2xl">
+    I am a Full Stack Web Development Intern with a passion for UI/UX design
+    and modern frontend technologies. I enjoy creating visually appealing,
+    responsive, and user-friendly digital experiences.
+  </p>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <h2 class="text-3xl font-bold mb-6">Resume</h2>
+  <p class="text-gray-400 mb-6">
+    Download my resume to learn more about my education, skills, and experience.
+  </p>
+
+  <!-- PDF Download -->
+  <a href="TANMAY2025RESUME.docx" download class="inline-block bg-orange-500 text-black px-6 py-3 rounded-lg font-semibold hover:bg-orange-400 transition">
+     Download Resume (PDF)
+  </a>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="text-3xl font-bold mb-6">Skills</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">C/C++</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">MS-Excel</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">HTML</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">CSS</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">JavaScript</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">IOT</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">React</div>
+    <div class="bg-[#11162a] p-4 rounded-xl text-center hover-card">Frontend</div>
+    
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <h2 class="text-3xl font-bold mb-6">Experience</h2>
+  <p class="text-gray-400 max-w-xl">
+    Full Stack Web Development Intern — worked on responsive UI design,
+    frontend development, and real-world web projects.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="text-3xl font-bold mb-6">IOT Projects</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-[#11162a] p-6 rounded-xl hover-card">Bird deterrent automatic sprinkler System.</div>
+    <div class="bg-[#11162a] p-6 rounded-xl hover-card">Device for plants to detect the soil Moisture, temperature and humidity 
+to the cloud computing</div>
+    <div class="bg-[#11162a] p-6 rounded-xl hover-card">Home automation to voice modulation</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="text-3xl font-bold mb-6">Contact</h2>
+  <p class="text-gray-400 mb-4">
+    Tanmay Malvi <br> 📞 9503838360
+  </p>
+
+  <div class="flex gap-6 text-2xl">
+    <a href="https://github.com/Tanmaymalvi" target="_blank" class="hover:text-orange-500">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/tanmay-malvi-553408331" target="_blank" class="hover:text-orange-500">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://instagram.com/tanmay_malvi_123" target="_blank" class="hover:text-orange-500">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+</section>
+
+</main>
+</div>
+
+<!-- JS -->
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.getElementById("sidebar");
+menuBtn.onclick = () => sidebar.classList.toggle("-translate-x-full");
+</script>
+
+</body>
+</html>
